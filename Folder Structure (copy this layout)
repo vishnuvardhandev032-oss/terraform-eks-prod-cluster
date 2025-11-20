@@ -1,0 +1,27 @@
+terraform-eks-prod-cluster/
+├── README.md
+├── modules/
+│   ├── vpc/
+│   │   ├── main.tf
+│   │   ├── variables.tf
+│   │   └── outputs.tf
+│   ├── eks/
+│   │   ├── main.tf
+│   │   ├── variables.tf
+│   │   └── outputs.tf
+│   └── nodegroup/
+│       ├── main.tf
+│       ├── variables.tf
+│       └── outputs.tf
+└── live/
+    ├── terragrunt.hcl
+    ├── dev/
+    │   ├── us-east-1/
+    │   │   ├── vpc/terragrunt.hcl
+    │   │   ├── eks/terragrunt.hcl
+    │   │   └── nodegroup/terragrunt.hcl
+    └── prod/
+        ├── us-east-1/
+        │   ├── vpc/terragrunt.hcl
+        │   ├── eks/terragrunt.hcl
+        │   └── nodegroup/terragrunt.hcl
